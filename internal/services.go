@@ -1,4 +1,3 @@
-// Package internal: Handlers and utility functions
 package internal
 
 import (

@@ -21,6 +21,5 @@ func main() {
 	}
 	defer listener.Close()
 
-	// Accept unlimited Connections and spawn goroutines to handle
 	h.HandleClients(listener, &md)
 }
